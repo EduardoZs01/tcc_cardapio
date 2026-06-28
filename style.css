@@ -9,6 +9,7 @@ body{
   background-color: #fffcfd;
 }
 /*mexendo na primeira parte de cardapio | intens*/
+
 .caixa{
  width: 90%;
   max-width: 1200px;
@@ -43,6 +44,7 @@ body{
   font-size: 30px;
 }
 /*mexendo nos bolos*/
+
 .tituloBolo{
   text-align: center;
   color: #5b1f20;
